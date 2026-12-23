@@ -56,7 +56,7 @@ Tanpa antarmuka yang rumit — cukup ketik atau tempel naskah, pilih karakter su
 
 ## 📄 Lisensi & Pengembangan
 
-Dikembangkan oleh **Al Kaumi (Zaidan Ali)**.  
+Dikembangkan oleh **AlKauuups**.  
 Silakan gunakan dan sebarkan tautan resmi aplikasi untuk mendukung pengembangan fitur berikutnya.
 
 <div align="center">
